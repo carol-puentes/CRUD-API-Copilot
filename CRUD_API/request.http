@@ -1,0 +1,27 @@
+###
+ GET https://localhost:44319/blogs
+
+
+### filtrado
+ GET https://localhost:44319/blogs/0
+
+
+
+### creacion
+POST https://localhost:44319/blogs
+Content-Type:application/json
+{
+  "Title":"My third blog",
+  "Body":"This my third blog"
+}
+
+### eliminar
+DELETE https://localhost:44319/blogs/0
+
+### actualizar
+PUT https://localhost:44319/blogs/2
+Content-Type:application/json
+{
+  "Title":"My third blog update",
+  "Body":"This my third blog"
+}
